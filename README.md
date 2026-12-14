@@ -1,33 +1,164 @@
-<h1 align="center">Hi 👋, I'm Priyanka Saini</h1>
-<h3 align="center">AI & Data Science Student | Aspiring AI Engineer | Building Intelligent Solutions</h3>
+<h1 align="center">Hey there, I'm Priyanka Saini 👋</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=priyankasaini3927&label=Profile%20views&color=0e75b6&style=flat" alt="priyankasaini3927" /> </p>
+<h3 align="center">
+  AI & Data Science Student | Aspiring AI Engineer | AI/ML & Automation Enthusiast
+</h3>
 
-- 🔭 I’m currently working on [Codevanta](https://github.com/priyankasaini3927/Codevanta)
-
-- 🌱 I’m currently learning **Machine Learning, LLMs, AI Agents, Docker & System Design**
-
-- 👯 I’m looking to collaborate on **AI/ML and Open Source Projects**
-
-- 🤝 I’m looking for help with **AI Agents, Machine Learning & Backend Development**
-
-- 👨‍💻 All of my projects are available at [https://github.com/priyankasaini3927](https://github.com/priyankasaini3927)
-
-- 💬 Ask me about **Python, FastAPI, AI/ML Projects & Automation**
-
-- 📫 How to reach me **rajendrasaini77987@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/priyanka-saini-460511261" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="priyanka-saini-460511261" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@rajendrasaini771" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@rajendrasaini771" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Exploring+AI+Agents+%26+LLMs;Turning+Ideas+Into+Projects;Learning+%7C+Building+%7C+Improving" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=priyankasaini3927&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/priyankasaini3927?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=priyankasaini3927&show_icons=true&locale=en&layout=compact" alt="priyankasaini3927" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=priyankasaini3927&show_icons=true&locale=en" alt="priyankasaini3927" /></p>
+## 💫 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=priyankasaini3927&" alt="priyankasaini3927" /></p>
+- 🎓 B.Tech student specializing in **Artificial Intelligence & Data Science**.
+- 🤖 Interested in AI/ML, LLMs, AI Agents and intelligent automation.
+- 🔭 Currently building **[Codevanta](https://github.com/priyankasaini3927/Codevanta)**.
+- 🌱 Exploring Machine Learning, LLMs, Docker and System Design.
+- ⚡ Interested in building practical AI-powered products and developer tools.
+- 👯 Open to collaborating on AI/ML and Open Source projects.
+- 💬 Ask me about Python, FastAPI, Flask, AI/ML and Automation.
+- 📫 Reach me at **rajendrasaini77987@gmail.com**.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,js,html,css" />
+</p>
+
+### Frameworks & Libraries
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,fastapi,react,tailwind,sklearn" />
+</p>
+
+### Databases & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker,aws,vscode,postman" />
+</p>
+
+### Automation & Development
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Thunder_Client-6C47FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🔍 Codevanta
+
+An AI-powered GitHub code review and analysis platform designed to identify issues, suggest fixes and improve code quality.
+
+**Focus:** AI Agents · GitHub Integration · FastAPI
+
+[View Repository](https://github.com/priyankasaini3927/Codevanta)
+
+</td>
+<td width="50%">
+
+### 📊 Smart Complaint Analyzer
+
+An intelligent complaint management system with ML-based classification, analytics and complaint tracking.
+
+**Focus:** Python · FastAPI · MongoDB · Machine Learning
+
+[View Repository](https://github.com/priyankasaini3927/Smart-Compliant-Analyzer)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 📱 QR Code Generator & Management System
+
+A web-based QR code generation and management application with database integration.
+
+**Focus:** Python · Flask · MySQL · JavaScript
+
+[View Repository](https://github.com/priyankasaini3927/QR-Code-Generator-Management-System)
+
+</td>
+<td width="50%">
+
+### 🏦 Bank Management System
+
+A C-based banking application demonstrating account management, structures and file handling.
+
+**Focus:** C · File Handling · Data Structures
+
+[View Repository](https://github.com/priyankasaini3927/Bank-Management-System)
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/priyankasaini3927?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <a href="https://gitshine.com/stats/priyankasaini3927">
+    <img src="https://gitshine.com/card/priyankasaini3927" alt="GitHub Analytics, Contributions, Stars and Streaks" width="100%" />
+  </a>
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=priyankasaini3927&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="70%" />
+</p>
+
+### 📅 Contribution Activity
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/6C63FF/priyankasaini3927" alt="GitHub Contribution Graph" width="100%" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/priyanka-saini-460511261">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.hackerearth.com/@rajendrasaini771">
+    <img src="https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white" />
+  </a>
+  <a href="mailto:rajendrasaini77987@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/priyankasaini3927">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Building today, innovating tomorrow."</i>
+</p>
+
+<h3 align="center">Thanks for visiting! ⭐</h3>
