@@ -1,8 +1,6 @@
-<h1 align="center">Hey there, I'm Priyanka Saini 👋</h1>
+<h1 align="center">Hi 👋, I'm Priyanka Saini</h1>
 
-<h3 align="center">
-  AI & Data Science Student | Aspiring AI Engineer | AI/ML & Automation Enthusiast
-</h3>
+<h3 align="center">AI & Data Science Student | Aspiring AI Engineer | AI/ML & Automation Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Exploring+AI+Agents+%26+LLMs;Turning+Ideas+Into+Projects;Learning+%7C+Building+%7C+Improving" alt="Typing SVG" />
@@ -11,6 +9,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=priyankasaini3927&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/priyankasaini3927?label=Followers&style=for-the-badge&color=blue" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/priyankasaini3927?label=Total%20Stars&style=for-the-badge&color=yellow" alt="GitHub Stars" />
 </p>
 
 ---
@@ -18,10 +17,10 @@
 ## 💫 About Me
 
 - 🎓 B.Tech student specializing in **Artificial Intelligence & Data Science**.
-- 🤖 Interested in AI/ML, LLMs, AI Agents and intelligent automation.
+- 🤖 Passionate about AI/ML, LLMs, AI Agents and intelligent automation.
 - 🔭 Currently building **[Codevanta](https://github.com/priyankasaini3927/Codevanta)**.
 - 🌱 Exploring Machine Learning, LLMs, Docker and System Design.
-- ⚡ Interested in building practical AI-powered products and developer tools.
+- 💡 Interested in building practical AI-powered products and developer tools.
 - 👯 Open to collaborating on AI/ML and Open Source projects.
 - 💬 Ask me about Python, FastAPI, Flask, AI/ML and Automation.
 - 📫 Reach me at **rajendrasaini77987@gmail.com**.
@@ -40,16 +39,9 @@
   <img src="https://skillicons.dev/icons?i=flask,fastapi,react,tailwind,sklearn" />
 </p>
 
-### Databases & Tools
+### Databases, Cloud & Tools
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker,aws,vscode,postman" />
-</p>
-
-### Automation & Development
-<p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Thunder_Client-6C47FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
 </p>
 
 ---
@@ -58,51 +50,50 @@
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🔍 Codevanta
 
-An AI-powered GitHub code review and analysis platform designed to identify issues, suggest fixes and improve code quality.
+AI-powered GitHub code review and analysis platform designed to identify issues, suggest fixes and improve code quality.
 
-**Focus:** AI Agents · GitHub Integration · FastAPI
+**Tech:** Python · FastAPI · AI Agents · GitHub API
 
-[View Repository](https://github.com/priyankasaini3927/Codevanta)
+[Explore Repository →](https://github.com/priyankasaini3927/Codevanta)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📊 Smart Complaint Analyzer
 
-An intelligent complaint management system with ML-based classification, analytics and complaint tracking.
+A complaint management platform with ML-based classification, analytics and complaint tracking.
 
-**Focus:** Python · FastAPI · MongoDB · Machine Learning
+**Tech:** Python · FastAPI · MongoDB · Machine Learning
 
-[View Repository](https://github.com/priyankasaini3927/Smart-Compliant-Analyzer)
+[Explore Repository →](https://github.com/priyankasaini3927/Smart-Compliant-Analyzer)
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📱 QR Code Generator & Management System
+### 📱 QR Code Generator
 
 A web-based QR code generation and management application with database integration.
 
-**Focus:** Python · Flask · MySQL · JavaScript
+**Tech:** Python · Flask · MySQL
 
-[View Repository](https://github.com/priyankasaini3927/QR-Code-Generator-Management-System)
+[Explore Repository →](https://github.com/priyankasaini3927/QR-Code-Generator-Management-System)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🏦 Bank Management System
 
-A C-based banking application demonstrating account management, structures and file handling.
+A C-based banking application demonstrating account management and file handling.
 
-**Focus:** C · File Handling · Data Structures
+**Tech:** C · File Handling · Programming Fundamentals
 
-[View Repository](https://github.com/priyankasaini3927/Bank-Management-System)
+[Explore Repository →](https://github.com/priyankasaini3927/Bank-Management-System)
 
 </td>
 </tr>
@@ -119,26 +110,31 @@ A C-based banking application demonstrating account management, structures and f
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <a href="https://gitshine.com/stats/priyankasaini3927">
-    <img src="https://gitshine.com/card/priyankasaini3927" alt="GitHub Analytics, Contributions, Stars and Streaks" width="100%" />
-  </a>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyankasaini3927&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyankasaini3927&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 ### 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=priyankasaini3927&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="70%" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=priyankasaini3927&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-### 📅 Contribution Activity
+### 📈 Contribution Activity
 
 <p align="center">
   <img src="https://ghchart.rshah.org/6C63FF/priyankasaini3927" alt="GitHub Contribution Graph" width="100%" />
 </p>
 
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=priyankasaini3927&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub Trophies" width="100%" />
+</p>
+
 ---
 
-## 🤝 Connect With Me
+## 📬 Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/priyanka-saini-460511261">
