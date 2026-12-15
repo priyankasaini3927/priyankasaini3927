@@ -3,7 +3,7 @@
 <h3 align="center">AI & Data Science Student | Aspiring AI Engineer</h3>
 
 <div align="center">
-  <img src="assets/developer-setup-banner.png" width="100%" alt="Priyanka Saini Developer Setup" />
+  <img src="developer-setup-banner.png" width="100%" alt="Priyanka Saini Developer Setup" />
 </div>
 
 <p align="center">
