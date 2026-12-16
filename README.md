@@ -106,7 +106,11 @@ Web-based QR code generation and management application with database integratio
 ### 🔥 Contribution Streak
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=priyankasaini3927&theme=tokyonight&hide_border=true" />
+  <img
+    width="70%"
+    src="https://streak-stats.demolab.com/?user=priyankasaini3927&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ### 📈 Contribution Activity
@@ -137,14 +141,6 @@ Web-based QR code generation and management application with database integratio
   <img src="./assets/momentum.dark.svg"
        width="100%"
        alt="Contribution Momentum" />
-</p>
-
-## 🔥 Contribution Journey
-
-<p align="center">
-  <img src="./assets/contributions.dark.svg"
-       width="100%"
-       alt="Contribution Streak and 3D Calendar" />
 </p>
 
 ## 💻 Repository Highlights
