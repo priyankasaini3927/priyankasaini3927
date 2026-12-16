@@ -143,22 +143,6 @@ Web-based QR code generation and management application with database integratio
        alt="Contribution Momentum" />
 </p>
 
-## 💻 Repository Highlights
-
-<p align="center">
-  <img src="./assets/repositories.dark.svg"
-       width="100%"
-       alt="Repository Statistics" />
-</p>
-
-## 🧠 Language Distribution
-
-<p align="center">
-  <img src="./assets/languages.dark.svg"
-       width="100%"
-       alt="Programming Language Statistics" />
-</p>
-
 ---
 
 ## 🌐 Connect With Me
