@@ -112,7 +112,13 @@ Web-based QR code generation and management application with database integratio
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/7B61FF/priyankasaini3927" width="100%" alt="Contribution Graph" />
+  <a href="https://github.com/priyankasaini3927">
+    <img
+      src="https://gitshine.com/graph?username=priyankasaini3927&theme=react-dark&bg_color=0D1117&color=8B5CF6&line=8B5CF6&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity"
+      alt="Priyanka's GitHub Activity Graph"
+      width="100%"
+    />
+  </a>
 </p>
 
 ### 🏆 GitHub Trophies
