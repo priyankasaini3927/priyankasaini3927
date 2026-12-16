@@ -1,0 +1,192 @@
+name: Profile Analytics Automation
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Check repository activity
+        id: activity
+        env:
+          ANALYTICS_TOKEN: ${{ secrets.ANALYTICS_TOKEN }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import hashlib
+          import requests
+
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          from pathlib import Path
+
+          username = "priyankasaini3927"
+          token = os.environ["ANALYTICS_TOKEN"]
+
+          headers = {
+              "Authorization": f"Bearer {token}",
+              "Accept": "application/vnd.github+json",
+              "X-GitHub-Api-Version": "2022-11-28"
+          }
+
+          url = "https://api.github.com/user/repos"
+
+          params = {
+              "visibility": "all",
+              "affiliation": "owner",
+              "per_page": 100,
+              "sort": "full_name",
+              "direction": "asc"
+          }
+
+          repositories = []
+
+          while url:
+              response = requests.get(
+                  url,
+                  headers=headers,
+                  params=params,
+                  timeout=30
+              )
+              response.raise_for_status()
+
+              for repo in response.json():
+                  if repo["full_name"].lower() == f"{username}/{username}".lower():
+                      continue
+
+                  repositories.append({
+                      "name": repo["full_name"],
+                      "pushed_at": repo["pushed_at"]
+                  })
+
+              url = response.links.get("next", {}).get("url")
+              params = None
+
+          repositories.sort(key=lambda item: item["name"].lower())
+
+          serialized = json.dumps(
+              repositories,
+              sort_keys=True,
+              separators=(",", ":")
+          )
+
+          fingerprint = hashlib.sha256(
+              serialized.encode("utf-8")
+          ).hexdigest()
+
+          snapshot_file = Path(".github/repository-activity.sha256")
+          pending_file = Path(".github/repository-activity.pending")
+
+          previous = (
+              snapshot_file.read_text().strip()
+              if snapshot_file.exists()
+              else ""
+          )
+
+          changed = fingerprint != previous
+
+          now = datetime.now(ZoneInfo("Asia/Kolkata"))
+          today = now.date().isoformat()
+
+          marker = Path(".github/last-analytics-refresh.txt")
+
+          last_refresh = (
+              marker.read_text().strip()
+              if marker.exists()
+              else ""
+          )
+
+          daily_due = today != last_refresh
+
+          manual_run = (
+              os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+          )
+
+          refresh = changed or daily_due or manual_run
+
+          if changed:
+              pending_file.write_text(fingerprint, encoding="utf-8")
+
+          print(f"Manual refresh: {manual_run}")
+          print(f"Repositories monitored: {len(repositories)}")
+          print(f"Repository activity changed: {changed}")
+          print(f"Daily refresh due: {daily_due}")
+          print(f"Refresh required: {refresh}")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              output.write(f"refresh={str(refresh).lower()}\n")
+              output.write(f"today={today}\n")
+          PY
+
+      - name: Generate developer achievement cards
+        if: steps.activity.outputs.refresh == 'true'
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: priyankasaini3927
+          cards: overview,momentum,contributions,repositories,languages
+          output-dir: assets
+          themes: dark
+          palette: purple
+          commit: false
+
+      - name: Generate custom contribution streak
+        if: steps.activity.outputs.refresh == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python generate_streak.py
+
+      - name: Commit all generated files
+        if: steps.activity.outputs.refresh == 'true'
+        env:
+          REFRESH_DATE: ${{ steps.activity.outputs.today }}
+        run: |
+          mkdir -p .github
+
+          if [ -f .github/repository-activity.pending ]; then
+            mv .github/repository-activity.pending \
+               .github/repository-activity.sha256
+          fi
+
+          echo "$REFRESH_DATE" \
+            > .github/last-analytics-refresh.txt
+
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/
+          git add .github/repository-activity.sha256
+          git add .github/last-analytics-refresh.txt
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh GitHub profile analytics [skip ci]"
+            git push
+          else
+            echo "No generated files changed."
+          fi
