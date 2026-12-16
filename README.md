@@ -23,7 +23,6 @@
 - 💡 Interested in building practical AI-powered products.
 - 🤝 Open to collaborating on AI/ML and Open Source projects.
 - 💬 Ask me about Python, FastAPI, Flask, AI/ML and Automation.
-- 📫 Reach me at **rajendrasaini77987@gmail.com**.
 
 ---
 
@@ -84,17 +83,6 @@ Web-based QR code generation and management application with database integratio
 **Tech:** Python · Flask · MySQL
 
 <a href="https://github.com/priyankasaini3927/QR-Code-Generator-Management-System">Explore Repository →</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏦 Bank Management System
-
-A C-based banking application demonstrating account management and file handling.
-
-**Tech:** C · File Handling
-
-<a href="https://github.com/priyankasaini3927/Bank-Management-System">Explore Repository →</a>
 
 </td>
 </tr>
