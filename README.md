@@ -107,8 +107,8 @@ Web-based QR code generation and management application with database integratio
 
 <p align="center">
   <img
-    width="70%"
-    src="https://streak-stats.demolab.com/?user=priyankasaini3927&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata"
+    width="90%"
+    src="./assets/contribution-streak.svg"
     alt="GitHub Contribution Streak"
   />
 </p>
