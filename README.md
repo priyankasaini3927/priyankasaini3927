@@ -121,10 +121,46 @@ Web-based QR code generation and management application with database integratio
   </a>
 </p>
 
-### 🏆 GitHub Trophies
+---
+
+## 🏆 Developer Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=priyankasaini3927&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="100%" />
+  <img src="./assets/overview.dark.svg"
+       width="100%"
+       alt="GitHub Developer Statistics" />
+</p>
+
+## 📈 Contribution Momentum
+
+<p align="center">
+  <img src="./assets/momentum.dark.svg"
+       width="100%"
+       alt="Contribution Momentum" />
+</p>
+
+## 🔥 Contribution Journey
+
+<p align="center">
+  <img src="./assets/contributions.dark.svg"
+       width="100%"
+       alt="Contribution Streak and 3D Calendar" />
+</p>
+
+## 💻 Repository Highlights
+
+<p align="center">
+  <img src="./assets/repositories.dark.svg"
+       width="100%"
+       alt="Repository Statistics" />
+</p>
+
+## 🧠 Language Distribution
+
+<p align="center">
+  <img src="./assets/languages.dark.svg"
+       width="100%"
+       alt="Programming Language Statistics" />
 </p>
 
 ---
