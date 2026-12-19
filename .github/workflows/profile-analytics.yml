@@ -184,9 +184,32 @@ jobs:
           git add .github/repository-activity.sha256
           git add .github/last-analytics-refresh.txt
 
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh GitHub profile analytics [skip ci]"
-            git push
-          else
+          if git diff --cached --quiet; then
             echo "No generated files changed."
+            exit 0
           fi
+
+          git commit -m "chore: refresh GitHub profile analytics [skip ci]"
+
+          for attempt in 1 2 3; do
+            echo "Push attempt: $attempt/3"
+
+            git fetch origin main
+
+            if ! git rebase origin/main; then
+              echo "Rebase conflict detected. Aborting safely."
+              git rebase --abort || true
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Analytics successfully pushed."
+              exit 0
+            fi
+
+            echo "Push rejected. Will retry with latest remote state."
+            sleep 3
+          done
+
+          echo "Failed to push after 3 attempts."
+          exit 1
