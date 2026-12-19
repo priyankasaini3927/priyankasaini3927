@@ -127,14 +127,6 @@ Web-based QR code generation and management application with database integratio
 
 ---
 
-## 🏆 Developer Achievements
-
-<p align="center">
-  <img src="./assets/overview.dark.svg"
-       width="100%"
-       alt="GitHub Developer Statistics" />
-</p>
-
 ## 📈 Contribution Momentum
 
 <p align="center">
