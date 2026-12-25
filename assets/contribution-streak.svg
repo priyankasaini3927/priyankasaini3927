@@ -209,7 +209,7 @@
           font-size="39"
           font-weight="bold"
           font-family="Arial, sans-serif">
-        237
+        251
     </text>
 
     <text x="652" y="188"
@@ -365,14 +365,14 @@
 
             <rect x="682" y="299"
                   width="17" height="17"
-                  rx="4" fill="#38bdf8">
+                  rx="4" fill="#8b5cf6">
                 <title>14 Dec 2026: 11 contributions</title>
             </rect>
             
 
             <rect x="706" y="299"
                   width="17" height="17"
-                  rx="4" fill="#6d28d9">
+                  rx="4" fill="#312e81">
                 <title>15 Dec 2026: 4 contributions</title>
             </rect>
             
@@ -393,7 +393,7 @@
 
             <rect x="538" y="323"
                   width="17" height="17"
-                  rx="4" fill="#38bdf8">
+                  rx="4" fill="#8b5cf6">
                 <title>18 Dec 2026: 11 contributions</title>
             </rect>
             
@@ -407,7 +407,7 @@
 
             <rect x="586" y="323"
                   width="17" height="17"
-                  rx="4" fill="#38bdf8">
+                  rx="4" fill="#8b5cf6">
                 <title>20 Dec 2026: 11 contributions</title>
             </rect>
             
@@ -428,7 +428,7 @@
 
             <rect x="658" y="323"
                   width="17" height="17"
-                  rx="4" fill="#38bdf8">
+                  rx="4" fill="#8b5cf6">
                 <title>23 Dec 2026: 12 contributions</title>
             </rect>
             
@@ -442,8 +442,8 @@
 
             <rect x="706" y="323"
                   width="17" height="17"
-                  rx="4" fill="#312e81">
-                <title>25 Dec 2026: 2 contributions</title>
+                  rx="4" fill="#38bdf8">
+                <title>25 Dec 2026: 16 contributions</title>
             </rect>
             
 
@@ -455,7 +455,7 @@
           fill="#64748b"
           font-size="10"
           font-family="Arial, sans-serif">
-        Updated: 25 Dec 2026, 03:11 AM IST
+        Updated: 25 Dec 2026, 10:00 PM IST
     </text>
 
     <text x="862" y="377"
