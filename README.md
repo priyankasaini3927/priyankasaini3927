@@ -18,7 +18,6 @@
 
 - 🎓 B.Tech student specializing in **Artificial Intelligence & Data Science**.
 - 🤖 Passionate about AI/ML, LLMs, AI Agents and intelligent automation.
-- 🚀 Currently building **[Codevanta](https://github.com/priyankasaini3927/Codevanta)**.
 - 🌱 Exploring Machine Learning, Docker and System Design.
 - 💡 Interested in building practical AI-powered products.
 - 🤝 Open to collaborating on AI/ML and Open Source projects.
