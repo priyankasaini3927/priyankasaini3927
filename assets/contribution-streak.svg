@@ -209,7 +209,7 @@
           font-size="39"
           font-weight="bold"
           font-family="Arial, sans-serif">
-        274
+        285
     </text>
 
     <text x="652" y="188"
@@ -330,7 +330,7 @@
 
             <rect x="562" y="299"
                   width="17" height="17"
-                  rx="4" fill="#6d28d9">
+                  rx="4" fill="#312e81">
                 <title>11 Dec 2026: 5 contributions</title>
             </rect>
             
@@ -365,7 +365,7 @@
 
             <rect x="682" y="299"
                   width="17" height="17"
-                  rx="4" fill="#38bdf8">
+                  rx="4" fill="#8b5cf6">
                 <title>16 Dec 2026: 13 contributions</title>
             </rect>
             
@@ -386,7 +386,7 @@
 
             <rect x="514" y="323"
                   width="17" height="17"
-                  rx="4" fill="#38bdf8">
+                  rx="4" fill="#8b5cf6">
                 <title>19 Dec 2026: 14 contributions</title>
             </rect>
             
@@ -421,7 +421,7 @@
 
             <rect x="634" y="323"
                   width="17" height="17"
-                  rx="4" fill="#38bdf8">
+                  rx="4" fill="#8b5cf6">
                 <title>24 Dec 2026: 14 contributions</title>
             </rect>
             
@@ -442,8 +442,8 @@
 
             <rect x="706" y="323"
                   width="17" height="17"
-                  rx="4" fill="#8b5cf6">
-                <title>27 Dec 2026: 10 contributions</title>
+                  rx="4" fill="#38bdf8">
+                <title>27 Dec 2026: 21 contributions</title>
             </rect>
             
 
@@ -455,7 +455,7 @@
           fill="#64748b"
           font-size="10"
           font-family="Arial, sans-serif">
-        Updated: 27 Dec 2026, 02:54 PM IST
+        Updated: 27 Dec 2026, 10:06 PM IST
     </text>
 
     <text x="862" y="377"
